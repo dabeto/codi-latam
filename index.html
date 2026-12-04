@@ -5,219 +5,303 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>CODI Latinoamérica Checklist</title>
-<meta name="description" content="Qué tiene CODI y qué le falta para lanzarse en toda Latinoamérica.">
+<meta name="description" content="Qué tiene CODI y qué le falta, país por país, para lanzarse en Latinoamérica, y si puede operar desde Colombia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#100c1a);--soft:light-dark(#f5f0fb,#17112a);--panel:light-dark(#ffffff,#1c1532);
 --ink:light-dark(#1d1530,#efeaf8);--dim:light-dark(#5d566e,#ada5c2);--line:light-dark(#e6def2,#2f2747);
---pu:light-dark(#5b2a9e,#b896f2);--pu2:light-dark(#3d1d6b,#d7c5fa);
+--pu:light-dark(#5b2a9e,#b896f2);
 --ok:light-dark(#157048,#5fd39a);--mid:light-dark(#a86200,#f2b350);--no:light-dark(#b3261e,#f28b82)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
-.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .in{max-width:1180px;margin:0 auto}
 h1,h2,h3{font-family:Poppins,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
-h1{font-size:clamp(30px,4.6vw,48px);max-width:20ch}
-h2{font-size:clamp(24px,3vw,32px);margin-bottom:.4em}
+h1{font-size:clamp(28px,4.2vw,44px);max-width:24ch}
+h2{font-size:clamp(24px,3vw,34px)}
 h3{font-size:18px}
-p{margin:.45em 0 0;max-width:72ch}
-.top{background:var(--soft)}
-.lede{font-size:18px}
-.score{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:14px;margin-top:24px}
-.score div{border-top:4px solid var(--c);padding-top:8px}
-.score b{display:block;font:700 clamp(28px,3.6vw,40px)/1 Poppins,sans-serif;color:var(--c)}
-.score span{color:var(--dim);font-size:14px}
-.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin-top:18px;background:var(--line)}
+p{margin:.45em 0 0;max-width:74ch}
+.top{background:var(--soft);padding-bottom:0}
+.lede{font-size:17.5px}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin-top:22px;padding-bottom:0;scrollbar-width:thin}
+.tabs a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-weight:600;font-size:14.5px;padding:10px 14px;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:0;white-space:nowrap}
+.tabs a:hover{background:color-mix(in srgb,var(--pu) 8%,transparent)}
+.tabs a[aria-current=page]{background:var(--bg);border-color:var(--line);color:var(--pu)}
+.tabs a .d{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:var(--c)}
+.head{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start}
+@media(min-width:900px){.head{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:12px;margin-top:16px}
+.facts div{border-top:3px solid var(--pu);padding-top:6px}
+.facts b{display:block;font:700 20px/1.2 Poppins,sans-serif}
+.facts span{color:var(--dim);font-size:13.5px}
+.verdict{border-radius:14px;padding:18px;background:color-mix(in srgb,var(--c) 10%,var(--panel));border:1px solid color-mix(in srgb,var(--c) 40%,transparent)}
+.verdict .k{font-size:13px;font-weight:600;color:var(--dim)}
+.verdict b{display:block;font:700 22px/1.2 Poppins,sans-serif;color:var(--c);margin:4px 0 6px}
+.verdict p{margin:0;font-size:15px}
+.bar{display:flex;height:12px;border-radius:6px;overflow:hidden;margin-top:14px;background:var(--line)}
 .bar i{display:block;height:100%}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
-.filters button{font:600 14px Inter,sans-serif;padding:9px 14px;min-height:40px;border-radius:20px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--pu);border-color:var(--pu);color:#fff}
-.group{margin-bottom:28px}
-.group h3{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:4px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px;font-size:13.5px;color:var(--dim)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--c)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;margin-top:26px}
+@media(min-width:900px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.group h3{border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:2px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .group h3 small{font:500 13px Inter,sans-serif;color:var(--dim)}
-.item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
-.item input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--pu)}
+.item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:3px 12px;padding:11px 0;border-bottom:1px solid var(--line);align-items:start}
+.item input{width:19px;height:19px;margin:2px 0 0;accent-color:var(--pu)}
 .item b{font-weight:600}
 .item p{grid-column:2/-1;margin:0;font-size:14.5px;color:var(--dim)}
 .tag{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:12px;white-space:nowrap;color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent)}
-.item[data-s=ok]{--c:var(--ok)}.item[data-s=mid]{--c:var(--mid)}.item[data-s=no]{--c:var(--no)}
 .item.done b{text-decoration:line-through;color:var(--dim)}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14.5px}
-th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{font-family:Poppins,sans-serif;font-size:14px}
-td.c{white-space:nowrap}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--c)}
-.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:16px;margin-top:18px}
-.ph{background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--pu);border-radius:12px;padding:16px}
-.ph .when{color:var(--pu);font-weight:600;font-size:14px}
-.ph ul{margin:.5em 0 0;padding-left:1.1em}
-.ph li{margin:.3em 0;font-size:15px}
+.legal li{margin:.5em 0}
+.legal ul{padding-left:1.15em;margin:.4em 0 0}
+.legal .need{margin-top:16px;padding:14px 16px;border-left:4px solid var(--pu);background:var(--soft);border-radius:0 10px 10px 0}
 .soft{background:var(--soft)}
 .note{color:var(--dim);font-size:13px}
-@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;color:var(--dim)}}
+.warn{font-size:13.5px;color:var(--dim);border-top:1px solid var(--line);padding-top:10px;margin-top:22px}
 </style>
 </head>
 <body>
 
 <header class="band top">
   <div class="in">
-    <h1>CODI ya funciona fuera de Colombia; lo que falta es lo fiscal y los pagos de cada país</h1>
-    <p class="lede">La operación de una copropiedad o empresa (cuotas, cartera, residentes, reservas, portería, PQRS, contabilidad) no depende del país. Lo que hoy está hecho para Colombia es la factura electrónica, los impuestos, la nómina, los documentos de identidad y los medios de pago.</p>
-    <div class="score" id="score"></div>
-    <div class="bar" id="bar"></div>
+    <h1>CODI en Latinoamérica, país por país</h1>
+    <p class="lede">Qué tenemos, qué falta y si podemos vender desde Colombia o hay que constituir empresa en cada país. La operación de la copropiedad o empresa no depende del país; lo que cambia es la factura electrónica, los impuestos, los pagos y la nómina.</p>
+    <nav class="tabs" id="tabs" aria-label="Países"></nav>
   </div>
 </header>
 
-<section class="band">
-  <div class="in">
-    <h2>Checklist</h2>
-    <p class="note" style="margin:-4px 0 14px">Las casillas son para su seguimiento y se guardan solo en este navegador.</p>
-    <div class="filters" id="filters">
-      <button type="button" data-f="all" aria-pressed="true">Todo</button>
-      <button type="button" data-f="ok" aria-pressed="false">Tenemos</button>
-      <button type="button" data-f="mid" aria-pressed="false">A medias</button>
-      <button type="button" data-f="no" aria-pressed="false">Falta</button>
-    </div>
-    <div id="list"></div>
-  </div>
-</section>
+<main class="band">
+  <div class="in" id="view"></div>
+</main>
 
-<section class="band soft">
+<footer class="band soft">
   <div class="in">
-    <h2>Qué pide cada país</h2>
-    <p>Lo mínimo para facturar y cobrar en cada mercado. La factura electrónica la exige cada autoridad tributaria con su propio formato, casi siempre a través de un proveedor autorizado.</p>
-    <div class="scroll" style="margin-top:14px">
-      <table class="stack">
-        <thead><tr><th>País</th><th>Moneda</th><th>Autoridad y factura electrónica</th><th>Identificación</th><th>Pagos locales</th><th>Cómo se llama la cuota</th></tr></thead>
-        <tbody id="countries"></tbody>
-      </table>
-    </div>
-    <p class="note" style="margin-top:8px">Referencia general para planear; validar cada país con un contador y un abogado local antes de lanzar.</p>
+    <p class="note">Análisis de diciembre de 2026 sobre el código de CODI (backend, administrador web y app de residentes). «Tenemos» = en producción; «A medias» = existe pero solo para Colombia o incompleto; «Falta» = no existe. Las casillas son para su seguimiento y se guardan solo en este navegador. Lo legal y tributario es orientación general para planear, no asesoría: confirmarlo con un abogado y un contador de cada país antes de lanzar.</p>
   </div>
-</section>
-
-<section class="band">
-  <div class="in">
-    <h2>Orden recomendado</h2>
-    <p>Primero volver el país una configuración y no algo fijo en el código; después abrir país por país, empezando donde ya hay clientes y donde el dólar quita el riesgo cambiario.</p>
-    <div class="phases" id="phases"></div>
-  </div>
-</section>
-
-<section class="band soft">
-  <div class="in">
-    <p class="note">Análisis de diciembre de 2026 sobre el código de CODI (backend, administrador web y app de residentes). «Tenemos» = ya está en producción; «A medias» = existe pero solo para Colombia o sin terminar; «Falta» = no existe.</p>
-  </div>
-</section>
+</footer>
 
 <script>
 {
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LBL = {ok:'Tenemos', mid:'A medias', no:'Falta'};
 const COL = {ok:'var(--ok)', mid:'var(--mid)', no:'var(--no)'};
-const G = [
- ['Producto y operación', [
-  ['ok','Gestión de copropiedades y empresas','Cuotas, cartera, residentes, reservas, portería virtual, PQRS, asambleas, comunicados y chat: nada de esto depende del país.'],
-  ['ok','Perfiles por tipo de cliente','Propiedad horizontal, empresa y educación, cada uno con sus textos y permisos.'],
-  ['ok','App de residentes y administrador web','Android, iOS y web, ya publicados.'],
-  ['ok','Asistente de IA, WhatsApp e integraciones','API para terceros con llaves y webhooks, asistente de IA y mensajería por WhatsApp.'],
-  ['ok','Onboarding legal en línea','Términos, documentos y datos de migración por enlace público.'],
- ]],
- ['Moneda y contabilidad', [
-  ['ok','Moneda por proyecto','Cada proyecto toma la moneda de su país (COP, MXN, USD) y la app formatea con ella.'],
-  ['ok','Tasas de cambio oficiales','TRM de la Superfinanciera, FIX de Banxico y DOF de México, con auxiliares y cierre anual en USD.'],
-  ['ok','Clientes fuera de Colombia','Ya hay proyectos operando en México, Estados Unidos, Panamá y Venezuela.'],
-  ['mid','Plan de cuentas','Plantillas de PUC colombiano, NIIF pymes y propiedad horizontal. Falta el catálogo de cada país (por ejemplo, el código agrupador del SAT en México).'],
-  ['mid','Informes contables y fiscales','Balance, resultados y auxiliares sirven en cualquier país; exógena, certificados y formatos son de la DIAN.'],
-  ['no','Más monedas con tasa oficial','PEN, CLP, ARS, GTQ, CRC y DOP no tienen fuente de tasa. Chile además indexa en UF.'],
- ]],
- ['Impuestos y factura electrónica', [
-  ['mid','Factura electrónica','Funciona con la DIAN a través de Difactu. No hay CFDI (México), SUNAT (Perú), SII (Chile), SRI (Ecuador), DGI (Panamá), ARCA (Argentina) ni las demás.'],
-  ['mid','Motor de impuestos','IVA, retención en la fuente, ReteIVA, ICA y UVT de Colombia. Falta poder definir tarifas y retenciones por país sin tocar código.'],
-  ['mid','Módulo tributario y calendario','IVA, renta, exógena y calendario tributario hechos para Colombia (en pruebas).'],
-  ['no','Proveedores de timbrado por país','Contratar un proveedor autorizado por país o uno regional que cubra varios (PAC en México, OSE en Perú, etc.).'],
-  ['no','Facturar las licencias de CODI fuera de Colombia','Hoy CODI se factura a sí mismo solo con la DIAN; hace falta facturar en la moneda y con el documento de cada país.'],
- ]],
- ['Nómina', [
-  ['mid','Arquitectura de nómina por país','El cálculo ya está separado por país, pero solo Colombia está implementada (incluye nómina electrónica y PILA).'],
-  ['no','Nómina de cada país','Seguridad social, prestaciones, retención y nómina electrónica de cada país. Se puede lanzar sin nómina y agregarla por país.'],
- ]],
- ['Pagos y recaudo', [
-  ['ok','Pasarela propia (PIPA)','Tarjetas, PSE, Efecty y Bre-B, con conciliación automática a la contabilidad.'],
-  ['mid','Tarjetas internacionales','El procesador de tarjetas opera en varios países; falta habilitar cada país y su moneda.'],
-  ['no','Medios de pago locales','SPEI y OXXO (México), Yape y Plin (Perú), Webpay (Chile), Yappy (Panamá), SINPE (Costa Rica), Mercado Pago (Argentina).'],
-  ['no','Extractos bancarios de cada país','La conciliación lee formatos de bancos colombianos; hay que sumar los bancos de cada país.'],
- ]],
- ['Datos del país', [
-  ['mid','Países y ciudades','Hay un catálogo de 6 países; la división política detallada (DIVIPOLA) es solo de Colombia.'],
-  ['mid','Documentos de identidad','Los tipos de documento son los de la DIAN (NIT, cédula). Faltan RFC, RUC, RUT, CUIT, cédula jurídica y su validación.'],
-  ['no','Festivos por país','Vencimientos, intereses de mora y reservas usan el calendario colombiano.'],
-  ['no','Teléfonos y direcciones por país','Formatos de celular, prefijos y direcciones pensados para Colombia.'],
- ]],
- ['Idioma, legal y comercial', [
-  ['mid','Español neutro','Todo está en español, pero con palabras de Colombia: «conjunto», «administración», «cuota». En México es «cuota de mantenimiento», en Argentina «expensas», en Chile «gastos comunes».'],
-  ['no','Portugués','Necesario solo para Brasil.'],
-  ['no','Términos y privacidad por país','Cada país tiene su ley de datos personales y de copropiedad o condominio; los contratos y términos de CODI citan leyes colombianas.'],
-  ['no','Precios y planes en moneda local','Lista de precios por país, impuestos incluidos.'],
-  ['no','Soporte y aliados locales','Horario por zona horaria, números de WhatsApp por país, contadores y administradoras aliadas.'],
- ]],
-];
+const VCOL = {si:'var(--ok)', reg:'var(--mid)', ent:'var(--no)'};
+const VLBL = {si:'Sí, desde Colombia', reg:'Sí, registrándonos allá', ent:'Mejor con empresa local'};
+
+// Lo que aplica a todos los países: el producto y la base legal.
+const COMMON = {
+  name: 'Común a todos', slug: 'comun',
+  items: [
+    ['Producto', [
+      ['ok','Gestión de copropiedades y empresas','Cuotas, cartera, residentes, reservas, portería virtual, PQRS, asambleas, comunicados y chat.'],
+      ['ok','App de residentes y administrador web','Android, iOS y web, ya publicados.'],
+      ['ok','Asistente de IA, WhatsApp e integraciones','API para terceros con llaves y webhooks.'],
+      ['ok','Moneda por proyecto','Cada proyecto toma la moneda de su país (COP, MXN, USD).'],
+      ['ok','Clientes fuera de Colombia','Hoy hay proyectos en México (12), Estados Unidos (6), Panamá (3) y Venezuela (2).'],
+    ]],
+    ['Lo que hay que volver configurable', [
+      ['mid','Impuestos y retenciones','Hoy son los de Colombia (IVA, retefuente, ReteIVA, ICA, UVT). Deben ser reglas por país.'],
+      ['mid','Tipos de documento','Hoy son los de la DIAN (NIT, cédula). Cada país tiene los suyos y su validación.'],
+      ['mid','Plan de cuentas','Hay PUC colombiano y NIIF pymes; cada país tiene su catálogo.'],
+      ['mid','Nómina','Está separada por país, pero solo Colombia está hecha.'],
+      ['mid','Vocabulario','«Conjunto», «administración» y «cuota» son palabras de Colombia.'],
+      ['no','Festivos, teléfonos y direcciones','Vencimientos, mora y reservas usan el calendario y formatos de Colombia.'],
+      ['no','Precios y facturación de CODI en moneda local','Hoy CODI se factura a sí mismo solo con la DIAN.'],
+    ]],
+  ],
+  legal: {
+    can: 'si',
+    why: 'Vender la licencia de software desde Colombia a un cliente de otro país es una exportación de servicios. No exige tener empresa allá para empezar.',
+    points: [
+      'En Colombia la venta al exterior puede ir sin IVA como exportación de servicios (art. 481 del Estatuto Tributario): contrato escrito, cliente sin negocios en Colombia y factura electrónica de exportación.',
+      'Los dólares entran por un banco colombiano con su declaración de cambio.',
+      'El cliente de afuera puede tener que retenernos impuesto de renta y liquidar el IVA de su país (o pedirnos registrarnos allá). Ese impuesto pagado afuera se descuenta en la renta de Colombia (art. 254 E.T.).',
+      'Pedir a la DIAN el certificado de residencia fiscal para aplicar los convenios de doble tributación (México, Chile, España, Canadá y otros) y la Decisión 578 de la Comunidad Andina (Ecuador, Perú, Bolivia).',
+      'Datos personales: CODI guarda datos de residentes de otros países. Hace falta un contrato de transmisión de datos con cada cliente y cumplir la ley de datos de cada país.',
+    ],
+    need: ['Recaudar dinero de los residentes en el país (ser pasarela o tener cuenta local).','Contratar personal o tener vendedores y oficina permanentes allá: crea un establecimiento permanente y obliga a tributar allá.','Licitar con entidades públicas o clientes que exigen factura local.','Brasil y Argentina, en la práctica.'],
+    alt: ['Un aliado o distribuidor local que facture allá.','Un empleador de registro (EOR) para contratar personas sin empresa.','Un procesador regional (dLocal, Mercado Pago, EBANX) para recaudar localmente y liquidar a Colombia.','Después, una filial (más común) o una sucursal.'],
+  },
+};
+
+// Por país: [nombre, slug, moneda, clientes hoy, fase, items, legal]
 const C = [
- ['México','MXN','SAT · CFDI 4.0 timbrado por un PAC','RFC','SPEI, OXXO, tarjetas','Cuota de mantenimiento'],
- ['Panamá','USD','DGI · factura electrónica por proveedor autorizado','RUC','ACH, Yappy, tarjetas','Cuota de mantenimiento'],
- ['Ecuador','USD','SRI · comprobantes electrónicos','RUC, cédula','Transferencia, tarjetas','Alícuota'],
- ['Perú','PEN','SUNAT · comprobantes vía OSE o SEE','RUC, DNI','Yape, Plin, tarjetas','Cuota de mantenimiento'],
- ['Chile','CLP (y UF)','SII · DTE (factura y boleta)','RUT','Webpay, transferencia','Gastos comunes'],
- ['Costa Rica','CRC','Hacienda · comprobantes electrónicos','Cédula física y jurídica','SINPE Móvil, tarjetas','Cuota de condominio'],
- ['Guatemala','GTQ','SAT · FEL por certificador','NIT, DPI','Transferencia, tarjetas','Cuota de mantenimiento'],
- ['Rep. Dominicana','DOP','DGII · e-CF','RNC, cédula','Transferencia, tarjetas','Cuota de mantenimiento'],
- ['Argentina','ARS','ARCA (ex AFIP) · factura electrónica','CUIT, DNI','Mercado Pago, transferencia','Expensas'],
- ['Brasil','BRL','Receita y municipios · NF-e / NFS-e','CNPJ, CPF','Pix, boleto','Condomínio (en portugués)'],
-];
-const P = [
- ['Fase 0','6–8 semanas','El país como configuración',['Tipos de documento, división política, festivos y formatos de teléfono por país.','Impuestos y retenciones como reglas por país, no en código.','Vocabulario por país (cuota, expensas, gastos comunes).','Precios y facturación de CODI en moneda local.']],
- ['Fase 1','2–3 meses','México',['Ya hay clientes y tasas oficiales de MXN.','CFDI 4.0 con un PAC, RFC y catálogo de cuentas del SAT.','SPEI y OXXO en la pasarela.','Nómina mexicana después, como módulo aparte.']],
- ['Fase 2','2 meses','Panamá y Ecuador',['Economías en dólares: sin riesgo cambiario.','Factura electrónica de DGI y SRI.','Medios de pago locales (Yappy, ACH).']],
- ['Fase 3','3–4 meses','Perú, Chile y Centroamérica',['SUNAT, SII (con UF), Hacienda CR y FEL de Guatemala.','Yape, Plin, Webpay y SINPE.','Tasas oficiales de PEN, CLP, CRC y GTQ.']],
- ['Después','—','Argentina y Brasil',['Argentina: inflación alta y controles cambiarios.','Brasil: portugués, NF-e por municipio y Pix.']],
+ ['México','mexico','MXN','12 proyectos','Fase 1',[
+   ['ok','Moneda y tipo de cambio','MXN con FIX de Banxico y DOF, auxiliares y cierre en USD.'],
+   ['ok','Clientes operando','12 proyectos ya usan CODI.'],
+   ['no','Factura electrónica CFDI 4.0','Timbrado con un PAC autorizado por el SAT, complementos de pago.'],
+   ['no','RFC y régimen fiscal','Tipo de documento y validación del RFC de terceros.'],
+   ['no','Catálogo de cuentas del SAT','Código agrupador para la contabilidad electrónica.'],
+   ['no','SPEI y OXXO','Pagos de residentes por transferencia y en efectivo.'],
+   ['no','Nómina mexicana','IMSS, INFONAVIT, ISR y CFDI de nómina.'],
+   ['mid','Vocabulario','«Cuota de mantenimiento», «condominio», «régimen de propiedad en condominio».'],
+ ],{can:'reg',why:'Se puede vender desde Colombia, pero el SAT pide registrarse como proveedor extranjero de servicios digitales.',points:[
+   'Registro ante el SAT (RFC) como proveedor extranjero de servicios digitales y cobro de IVA del 16 % cuando el cliente no pueda acreditarlo.',
+   'Hay convenio de doble tributación Colombia–México: con el certificado de residencia se evita pagar renta dos veces.',
+   'Los clientes mexicanos piden CFDI para deducir; una factura del exterior es deducible con requisitos, pero muchos prefieren CFDI. Un distribuidor local lo resuelve.',
+   'Datos personales: Ley Federal de Protección de Datos Personales en Posesión de los Particulares (nueva versión de 2025).',
+ ]}],
+ ['Panamá','panama','USD','3 proyectos','Fase 2',[
+   ['ok','Moneda','Usa dólares: sin riesgo cambiario.'],
+   ['ok','Clientes operando','3 proyectos ya usan CODI.'],
+   ['no','Factura electrónica de la DGI','Por medio de un proveedor autorizado (PAC).'],
+   ['no','RUC y dígito verificador','Tipo de documento y validación.'],
+   ['no','Yappy y ACH','Pagos locales de residentes.'],
+   ['no','Nómina panameña','CSS, décimo tercer mes, ISR.'],
+   ['mid','Vocabulario','«Cuota de mantenimiento», «PH» (también se usa en Panamá).'],
+ ],{can:'si',why:'Panamá grava solo la renta de fuente panameña; vender software desde Colombia es viable sin empresa local.',points:[
+   'Los pagos al exterior por servicios que el cliente usa para su renta panameña pueden tener retención; confirmar con un contador.',
+   'No hay convenio de doble tributación con Colombia: revisar el costo de la retención.',
+   'Para recaudar cuotas de residentes en Panamá hace falta un aliado de pagos o cuenta local.',
+   'Datos personales: Ley 81 de 2019.',
+ ]}],
+ ['Ecuador','ecuador','USD','—','Fase 2',[
+   ['ok','Moneda','Usa dólares: sin riesgo cambiario.'],
+   ['no','Comprobantes electrónicos del SRI','Factura, retenciones y notas.'],
+   ['no','RUC y cédula','Tipos de documento y validación.'],
+   ['no','Pagos locales','Transferencias y tarjetas locales.'],
+   ['no','Nómina ecuatoriana','IESS, décimos, fondos de reserva.'],
+   ['mid','Vocabulario','«Alícuota» en vez de cuota.'],
+ ],{can:'reg',why:'Se puede vender desde Colombia; los servicios digitales del exterior pagan IVA en Ecuador.',points:[
+   'IVA sobre servicios digitales de proveedores extranjeros (hoy 15 %): registro ante el SRI o cobro a través de los medios de pago.',
+   'El cliente paga el impuesto a la salida de divisas (ISD) al girar al exterior: encarece el precio.',
+   'Aplica la Decisión 578 de la Comunidad Andina para evitar la doble tributación.',
+   'Datos personales: Ley Orgánica de Protección de Datos Personales (2021).',
+ ]}],
+ ['Perú','peru','PEN','—','Fase 3',[
+   ['no','Moneda y tipo de cambio','Falta fuente oficial de la tasa del sol (SBS).'],
+   ['no','Comprobantes de la SUNAT','Por medio de un OSE o el sistema de emisión.'],
+   ['no','RUC y DNI','Tipos de documento y validación.'],
+   ['no','Yape y Plin','Los pagos más usados por residentes.'],
+   ['no','Nómina peruana','EsSalud, AFP/ONP, CTS, gratificaciones, PLAME.'],
+   ['mid','Vocabulario','«Junta de propietarios», «cuota de mantenimiento».'],
+ ],{can:'reg',why:'Se puede vender desde Colombia, con IGV sobre servicios digitales desde 2024.',points:[
+   'IGV del 18 % sobre servicios digitales de no domiciliados: registro cuando el cliente es persona natural; una empresa peruana lo liquida ella misma.',
+   'Puede aplicar retención de renta sobre pagos a no domiciliados; la Decisión 578 de la CAN define dónde se grava.',
+   'Datos personales: Ley 29733, que pide informar los flujos de datos al exterior.',
+ ]}],
+ ['Chile','chile','CLP y UF','—','Fase 3',[
+   ['no','Moneda y UF','Falta CLP y la indexación en UF (gastos comunes suelen ir en pesos y contratos en UF).'],
+   ['no','DTE del SII','Factura y boleta electrónica.'],
+   ['no','RUT','Tipo de documento con dígito verificador.'],
+   ['no','Webpay y transferencias','Pagos de residentes.'],
+   ['no','Nómina chilena','AFP, Isapre/Fonasa, seguro de cesantía, Previred.'],
+   ['mid','Vocabulario','«Gastos comunes», «comunidad», «Ley de Copropiedad 21.442».'],
+ ],{can:'reg',why:'Se puede vender desde Colombia; el SII tiene un registro simplificado para servicios digitales del exterior.',points:[
+   'IVA del 19 % sobre servicios digitales cuando el cliente no es contribuyente del IVA (registro simplificado); entre empresas, lo liquida el cliente.',
+   'Hay convenio de doble tributación Colombia–Chile; los pagos al exterior pueden tener impuesto adicional (retención) reducido por el convenio.',
+   'Datos personales: nueva Ley 21.719, con agencia de protección de datos, vigente desde diciembre de 2026.',
+ ]}],
+ ['Costa Rica','costa-rica','CRC','—','Fase 3',[
+   ['no','Moneda y tipo de cambio','Falta CRC con la tasa del Banco Central.'],
+   ['no','Comprobantes electrónicos de Hacienda','Factura electrónica versión 4.4.'],
+   ['no','Cédula física y jurídica','Tipos de documento y validación.'],
+   ['no','SINPE Móvil','El pago más usado entre personas.'],
+   ['no','Nómina costarricense','CCSS, aguinaldo, INS.'],
+   ['mid','Vocabulario','«Condominio», «cuota condominal».'],
+ ],{can:'reg',why:'Se puede vender desde Colombia; el IVA de servicios digitales se cobra por medio de las tarjetas o con registro.',points:[
+   'IVA del 13 % sobre servicios digitales transfronterizos, cobrado por los emisores de tarjetas o con registro ante Hacienda.',
+   'Los pagos al exterior pueden tener impuesto sobre remesas; confirmar la tarifa.',
+   'Datos personales: Ley 8968.',
+ ]}],
+ ['Guatemala','guatemala','GTQ','—','Fase 3',[
+   ['no','Moneda y tipo de cambio','Falta GTQ con la tasa del Banguat.'],
+   ['no','Factura FEL','Por medio de un certificador autorizado por la SAT.'],
+   ['no','NIT y DPI','Tipos de documento y validación.'],
+   ['no','Pagos locales','Transferencias y tarjetas.'],
+   ['no','Nómina guatemalteca','IGSS, bono 14, aguinaldo.'],
+ ],{can:'si',why:'Se puede empezar desde Colombia; el costo está en la retención que hace el cliente.',points:[
+   'Los pagos a no residentes tienen retención del impuesto sobre la renta; confirmar la tarifa y si el cliente liquida IVA.',
+   'No hay ley general de datos personales: aplicar el estándar colombiano y el contrato.',
+ ]}],
+ ['Rep. Dominicana','republica-dominicana','DOP','—','Fase 3',[
+   ['no','Moneda y tipo de cambio','Falta DOP con la tasa del Banco Central.'],
+   ['no','Factura electrónica e-CF de la DGII','Por medio de un proveedor autorizado.'],
+   ['no','RNC y cédula','Tipos de documento y validación.'],
+   ['no','Pagos locales','Transferencias y tarjetas.'],
+   ['no','Nómina dominicana','TSS, regalía pascual.'],
+ ],{can:'si',why:'Se puede empezar desde Colombia, pero la retención sobre pagos al exterior es alta.',points:[
+   'Los pagos a no residentes tienen retención alta (cerca del 27 %); con ese costo, un aliado local suele salir mejor.',
+   'Datos personales: Ley 172-13.',
+ ]}],
+ ['Argentina','argentina','ARS','—','Después',[
+   ['no','Moneda','Falta ARS; inflación alta obliga a actualizar precios seguido.'],
+   ['no','Factura electrónica de ARCA (ex AFIP)','Facturas A, B y C.'],
+   ['no','CUIT y DNI','Tipos de documento y validación.'],
+   ['no','Mercado Pago y transferencias','Pagos de residentes.'],
+   ['no','Nómina argentina','Cargas sociales, SAC, convenios colectivos.'],
+   ['mid','Vocabulario','«Expensas», «consorcio».'],
+ ],{can:'ent',why:'Cobrar desde el exterior es costoso y limitado; lo usual es empresa local o un aliado.',points:[
+   'Pagar servicios al exterior tiene restricciones cambiarias y retenciones altas para el cliente.',
+   'IVA del 21 % sobre servicios digitales del exterior, cobrado por los medios de pago.',
+   'Datos personales: Ley 25.326.',
+ ]}],
+ ['Brasil','brasil','BRL','—','Después',[
+   ['no','Moneda','Falta BRL con la tasa del Banco Central.'],
+   ['no','Portugués','Toda la plataforma, la app y el soporte.'],
+   ['no','NF-e / NFS-e','Factura de servicios, distinta en cada municipio.'],
+   ['no','CNPJ y CPF','Tipos de documento y validación.'],
+   ['no','Pix y boleto','Los pagos más usados.'],
+   ['no','Nómina brasileña','INSS, FGTS, eSocial, 13.º salario.'],
+ ],{can:'ent',why:'En la práctica hace falta empresa local: importar un servicio le cuesta al cliente cerca de 40 % en impuestos.',points:[
+   'La importación de servicios paga varios tributos juntos (IRRF, CIDE, PIS/COFINS, ISS e IOF).',
+   'Datos personales: LGPD, con su autoridad (ANPD).',
+ ]}],
 ];
 
-const KEY = 'codi-latam-checks';
+const KEY = 'codi-latam-checks-v2';
 let done = {}; try { done = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
-let filter = 'all';
 
-function render(){
-  const all = G.flatMap(g => g[1]);
-  const n = {ok:0, mid:0, no:0}; all.forEach(i => n[i[0]]++);
-  document.getElementById('score').innerHTML = ['ok','mid','no'].map(k => '<div style="--c:'+COL[k]+'"><b>'+n[k]+'</b><span>'+LBL[k]+' de '+all.length+' puntos</span></div>').join('');
-  document.getElementById('bar').innerHTML = ['ok','mid','no'].map(k => '<i style="width:'+(n[k]/all.length*100)+'%;background:'+COL[k]+'"></i>').join('');
-  document.getElementById('list').innerHTML = G.map((g, gi) => {
-    const items = g[1].map((it, ii) => ({it, id: gi+'-'+ii})).filter(x => filter === 'all' || x.it[0] === filter);
-    if (!items.length) return '';
-    return '<div class="group"><h3>'+esc(g[0])+'<small>'+g[1].filter(i => i[0]==='ok').length+' de '+g[1].length+' listos</small></h3>' +
-      items.map(({it, id}) => '<label class="item'+(done[id]?' done':'')+'" data-s="'+it[0]+'"><input type="checkbox" data-id="'+id+'"'+(done[id]?' checked':'')+'><b>'+esc(it[1])+'</b><span class="tag">'+LBL[it[0]]+'</span><p>'+esc(it[2])+'</p></label>').join('') + '</div>';
-  }).join('');
+const tally = items => { const n = {ok:0, mid:0, no:0}; items.forEach(i => n[i[0]]++); return n; };
+const bar = items => { const n = tally(items), t = items.length || 1;
+  return '<div class="bar">' + ['ok','mid','no'].map(k => '<i style="width:'+(n[k]/t*100)+'%;background:'+COL[k]+'"></i>').join('') + '</div>' +
+    '<div class="legend">' + ['ok','mid','no'].map(k => '<span style="--c:'+COL[k]+'">'+n[k]+' '+LBL[k].toLowerCase()+'</span>').join('') + '</div>'; };
+const item = (it, id) => '<label class="item'+(done[id]?' done':'')+'" style="--c:'+COL[it[0]]+'"><input type="checkbox" data-id="'+id+'"'+(done[id]?' checked':'')+'><b>'+esc(it[1])+'</b><span class="tag">'+LBL[it[0]]+'</span><p>'+esc(it[2])+'</p></label>';
+const verdict = l => '<div class="verdict" style="--c:'+VCOL[l.can]+'"><div class="k">¿Podemos operar desde Colombia?</div><b>'+VLBL[l.can]+'</b><p>'+esc(l.why)+'</p></div>';
+
+function tabs(cur){
+  const all = [[COMMON.name, COMMON.slug, null]].concat(C.map(c => [c[0], c[1], c[6].can]));
+  document.getElementById('tabs').innerHTML = all.map(t => '<a href="#'+t[1]+'"'+(t[1]===cur?' aria-current="page"':'')+'>'+(t[2]?'<span class="d" style="--c:'+VCOL[t[2]]+'"></span>':'')+esc(t[0])+'</a>').join('');
 }
-document.getElementById('countries').innerHTML = C.map(c => '<tr><td data-l="País"><b>'+esc(c[0])+'</b></td><td data-l="Moneda" class="c">'+esc(c[1])+'</td><td data-l="Factura">'+esc(c[2])+'</td><td data-l="Identificación">'+esc(c[3])+'</td><td data-l="Pagos">'+esc(c[4])+'</td><td data-l="La cuota">'+esc(c[5])+'</td></tr>').join('');
-document.getElementById('phases').innerHTML = P.map(p => '<div class="ph"><div class="when">'+esc(p[0])+' · '+esc(p[1])+'</div><h3 style="margin-top:4px">'+esc(p[2])+'</h3><ul>'+p[3].map(x => '<li>'+esc(x)+'</li>').join('')+'</ul></div>').join('');
 
-document.getElementById('filters').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  filter = b.dataset.f;
-  document.querySelectorAll('#filters button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-  render();
-});
-document.getElementById('list').addEventListener('change', e => {
+function common(){
+  const L = COMMON.legal, items = COMMON.items.flatMap(g => g[1]);
+  return '<div class="head"><div><h2>Lo que vale para todos los países</h2><p>Primero hay que volver el país una configuración y no algo fijo en el código. Con eso, cada país nuevo es sobre todo su factura electrónica y sus pagos.</p>'+bar(items)+'</div>'+verdict(L)+'</div>' +
+    '<div class="cols"><div>' + COMMON.items.map((g, gi) => '<div class="group" style="margin-bottom:24px"><h3>'+esc(g[0])+'<small>'+g[1].filter(i => i[0]==='ok').length+' de '+g[1].length+'</small></h3>'+g[1].map((it, ii) => item(it, 'comun-'+gi+'-'+ii)).join('')+'</div>').join('') + '</div>' +
+    '<div class="legal"><div class="group"><h3>Lo legal: vender desde Colombia</h3></div><ul>'+L.points.map(p => '<li>'+esc(p)+'</li>').join('')+'</ul>' +
+    '<div class="need"><b>Hay que constituir empresa (o tener un aliado) cuando:</b><ul>'+L.need.map(p => '<li>'+esc(p)+'</li>').join('')+'</ul></div>' +
+    '<div class="need" style="border-color:var(--ok)"><b>Alternativas antes de constituir:</b><ul>'+L.alt.map(p => '<li>'+esc(p)+'</li>').join('')+'</ul></div></div></div>' +
+    '<p class="warn">Resumen por país: '+C.map(c => esc(c[0])+' — '+VLBL[c[6].can].toLowerCase()).join(' · ')+'.</p>';
+}
+
+function country(c){
+  const [name, slug, cur, clients, phase, items, L] = c;
+  return '<div class="head"><div><h2>'+esc(name)+'</h2>' +
+    '<div class="facts"><div><b>'+esc(cur)+'</b><span>Moneda</span></div><div><b>'+esc(clients)+'</b><span>Clientes hoy</span></div><div><b>'+esc(phase)+'</b><span>Orden sugerido</span></div></div>'+bar(items)+'</div>'+verdict(L)+'</div>' +
+    '<div class="cols"><div class="group"><h3>Qué tenemos y qué falta<small>'+items.filter(i => i[0]==='ok').length+' de '+items.length+' listos</small></h3>'+items.map((it, i) => item(it, slug+'-'+i)).join('')+
+    '<p class="note" style="margin-top:10px">Además de lo común a todos los países (pestaña «Común a todos»).</p></div>' +
+    '<div class="legal"><div class="group"><h3>Lo legal y tributario</h3></div><ul>'+L.points.map(p => '<li>'+esc(p)+'</li>').join('')+'</ul>' +
+    '<div class="need"><b>Constituir empresa en '+esc(name)+' sería necesario si</b> vamos a recaudar las cuotas de los residentes allá, contratar personal o tener oficina permanente, o licitar con entidades públicas.</div></div></div>';
+}
+
+function show(){
+  const slug = (location.hash || '#comun').slice(1);
+  const c = C.find(x => x[1] === slug);
+  tabs(c ? slug : 'comun');
+  document.getElementById('view').innerHTML = c ? country(c) : common();
+}
+
+document.getElementById('view').addEventListener('change', e => {
   const id = e.target.dataset.id; if (!id) return;
   done[id] = e.target.checked;
   try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (err) {}
   e.target.closest('.item').classList.toggle('done', e.target.checked);
 });
-render();
+window.addEventListener('hashchange', () => { show(); window.scrollTo({top: 0}); });
+show();
 }
 </script>
 </body>
